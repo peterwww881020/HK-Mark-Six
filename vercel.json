@@ -4,6 +4,24 @@
       "includeFiles": "{firebase-applet-config.json,public/assets/aistudio/mark6_history_ace94645.csv}"
     }
   },
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.hkmarksixrecord.com"
+        }
+      ],
+      "destination": "https://hkmarksixrecord.com/:path",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
   "crons": [
     {
       "path": "/api/cron",
